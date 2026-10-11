@@ -2,5 +2,9 @@
 ## Volodymyr Shchyrov
 
 
-### GK11
+### GK11 Einfache Abfragen
 [Open document](./GK11/GK11Doc.md)
+
+
+### GK52 Datenmodellierung
+[Open document](./GK52/GK52Doc.md)
